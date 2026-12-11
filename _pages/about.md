@@ -5,7 +5,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<p style="font-size: .75em; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #b5654a; margin: 0 0 .3em;">Welcome to my homepage</p>
+<div style="font-size: 2em; font-weight: 700; color: #1f3a5f; line-height: 1.25; margin: 0 0 .6em;">Welcome to my homepage</div>
 
 
 I am a postdoctoral researcher in the Department of Mathematics at Jeonbuk National University, Jeonju, Korea.
