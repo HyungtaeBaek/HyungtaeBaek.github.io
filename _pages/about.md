@@ -1,6 +1,5 @@
 ---
 permalink: /
-title: "Hyungtae Baek"
 author_profile: true
 redirect_from:
   - /about/
