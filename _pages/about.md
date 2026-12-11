@@ -5,6 +5,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<p style="font-size: .75em; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #b5654a; margin: 0 0 .3em;">Welcome to my homepage</p>
+
 
 I am a postdoctoral researcher in the Department of Mathematics at Jeonbuk National University, Jeonju, Korea.
 I received my Ph.D. in Mathematics from Kyungpook National University in August 2026 under the supervision of Prof. Jung Wook Lim.
