@@ -2,7 +2,7 @@
 title: "The Anderson rings over a von Neumann regular ring"
 collection: talks
 talk_type: "seminar"
-talk_scope: "domestic"
+talk_scope: "international"
 permalink: /talks/2024-10-05-the-anderson-rings-over-a-von
 venue: "KPPY Combinatorics Seminar"
 date: 2024-10-05
