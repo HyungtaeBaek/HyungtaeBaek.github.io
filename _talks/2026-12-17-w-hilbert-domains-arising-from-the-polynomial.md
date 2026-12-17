@@ -4,7 +4,7 @@ collection: talks
 talk_type: "conference"
 talk_scope: "international"
 permalink: /talks/2026-12-17-w-hilbert-domains-arising-from-the-polynomial
-venue: "International Conference on Applied Mathematics, Ton Duc Thang University"
+venue: "International Conference on Applied Mathematics"
 date: 2026-12-17
 location: "Ho Chi Minh City, Vietnam"
 ---
