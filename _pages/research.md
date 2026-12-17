@@ -45,6 +45,7 @@ and on how local properties of integral domains behave under extensions and pull
 * [Local properties of integral domains under extensions and pullback constructions]({{ base_path }}/papers/Local-properties) (with J. W. Lim, O. Ouzzaouit and A. Tamoussit), preprint
 
 **Selected talks**
+* $w$-Hilbert domains arising from the polynomial ring and its extensions, International Conference on Applied Mathematics, Ho Chi Minh City, Vietnam, 2026
 * On $w$-Hilbert domains, International Conference for the 80th Anniversary of the Korean Mathematical Society, Seoul, 2026
 * A new approach to $w$-operations inspired by Hilbert rings, 2026 KSCAM Conference, Jeju (Outstanding Presenter Award)
 

@@ -57,7 +57,7 @@ Publications
 
 Talks
 ======
-48 talks at conferences, workshops and seminars since 2020. See the full list on the [Talks]({{ base_path }}/talks/) page.
+51 talks at conferences, workshops and seminars since 2020. See the full list on the [Talks]({{ base_path }}/talks/) page.
 
 Teaching
 ======

@@ -33,4 +33,4 @@ Service
 
 Talks
 ======
-48 talks at conferences, workshops and seminars in Korea, Italy, Austria, China, Japan, Russia (online) and the US (online). See the full list on the [Talks](/talks/) page.
+51 talks at conferences, workshops and seminars in Korea, Italy, Austria, China, Japan, Vietnam, Russia (online) and the US (online). See the full list on the [Talks](/talks/) page.
