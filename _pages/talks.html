@@ -1,156 +1,107 @@
 ---
-layout: archive
+layout: card
 title: "Talks"
 permalink: /talks/
-author_profile: true
 ---
+{% include base_path %}
+{% assign all = site.talks | sort: "date" | reverse %}
+<div class="c">
+  <h2 class="t">Talks <small>{{ all.size }} in total</small></h2>
+
+  <!-- 탭 버튼 -->
+  <div class="tabs">
+    {% assign n = all | where: "talk_type", "conference" %}
+    <button class="on" data-tab="conference">Conference<span>{{ n.size }}</span></button>
+    {% assign n = all | where: "talk_type", "workshop" %}
+    <button class="" data-tab="workshop">Workshop<span>{{ n.size }}</span></button>
+    {% assign n = all | where: "talk_type", "seminar" %}
+    <button class="" data-tab="seminar">Seminar<span>{{ n.size }}</span></button>
+  </div>
+
+  <!-- Conference -->
+  <div class="tab on" id="tab-conference">
+    {% assign list = all | where: "talk_type", "conference" | where: "talk_scope", "international" %}
+    {% if list.size > 0 %}
+    <details class="sec">
+      <summary>International<span class="cnt">{{ list.size }}</span></summary>
+      <div class="bd">
+      {% for talk in list %}
+        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% endfor %}
+      </div>
+    </details>
+    {% endif %}
+    {% assign list = all | where: "talk_type", "conference" | where: "talk_scope", "domestic" %}
+    {% if list.size > 0 %}
+    <details class="sec">
+      <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
+      <div class="bd">
+      {% for talk in list %}
+        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% endfor %}
+      </div>
+    </details>
+    {% endif %}
+  </div>
+
+  <!-- Workshop -->
+  <div class="tab" id="tab-workshop">
+    {% assign list = all | where: "talk_type", "workshop" | where: "talk_scope", "international" %}
+    {% if list.size > 0 %}
+    <details class="sec">
+      <summary>International<span class="cnt">{{ list.size }}</span></summary>
+      <div class="bd">
+      {% for talk in list %}
+        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% endfor %}
+      </div>
+    </details>
+    {% endif %}
+    {% assign list = all | where: "talk_type", "workshop" | where: "talk_scope", "domestic" %}
+    {% if list.size > 0 %}
+    <details class="sec">
+      <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
+      <div class="bd">
+      {% for talk in list %}
+        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% endfor %}
+      </div>
+    </details>
+    {% endif %}
+  </div>
+
+  <!-- Seminar -->
+  <div class="tab" id="tab-seminar">
+    {% assign list = all | where: "talk_type", "seminar" | where: "talk_scope", "international" %}
+    {% if list.size > 0 %}
+    <details class="sec">
+      <summary>International<span class="cnt">{{ list.size }}</span></summary>
+      <div class="bd">
+      {% for talk in list %}
+        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% endfor %}
+      </div>
+    </details>
+    {% endif %}
+    {% assign list = all | where: "talk_type", "seminar" | where: "talk_scope", "domestic" %}
+    {% if list.size > 0 %}
+    <details class="sec">
+      <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
+      <div class="bd">
+      {% for talk in list %}
+        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% endfor %}
+      </div>
+    </details>
+    {% endif %}
+  </div>
+</div>
+
 <script>
-  MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']]
-    }
-  };
-</script>
-<script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-<!-- 👆 여기까지 추가 👆 -->
-<!-- CSS 스타일: 탭 레이아웃 및 간격 조정 -->
-<style>
-  /* 상단 메뉴 현재 페이지 클릭 방지 해제 */
-  li.active a, .active a, .masthead__menu-item.active a {
-    cursor: pointer !important;
-    pointer-events: auto !important;
-  }
-
-  .tab-container {
-    display: flex;
-    justify-content: center;
-    gap: 40px;
-    margin-bottom: 25px;
-    border-bottom: 1px solid #ddd;
-  }
-  
-  .tab-btn {
-    background: none;
-    border: none;
-    border-bottom: 3px solid transparent;
-    padding: 10px 10px;
-    font-size: 1.2em;
-    font-weight: bold;
-    color: #555;
-    cursor: pointer;
-  }
-  
-  .tab-btn:hover {
-    color: #000;
-  }
-
-  .tab-btn.active {
-    color: #007bff;
-    border-bottom: 3px solid #007bff;
-  }
-
-  .tab-content {
-    display: none;
-  }
-
-  .tab-content.active {
-    display: block;
-  }
-</style>
-
-<!-- 탭 버튼 영역 -->
-<div class="tab-container">
-  <button class="tab-btn active" onclick="switchTab(event, 'content-conference')">Conference</button>
-  <button class="tab-btn" onclick="switchTab(event, 'content-workshop')">Workshop</button>
-  <button class="tab-btn" onclick="switchTab(event, 'content-seminar')">Seminar</button>
-</div>
-
-<!-- 1. Conference 내용 -->
-<div id="content-conference" class="tab-content active">
-  <details>
-    <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">International</summary>
-    <ul>
-    {% for talk in site.talks reversed %}
-      {% if talk.talk_type == 'conference' and talk.talk_scope == 'international' %}
-        <li><b>{{ talk.title }}</b><br>{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</li>
-      {% endif %}
-    {% endfor %}
-    </ul>
-  </details>
-  <details>
-    <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">Domestic</summary>
-    <ul>
-    {% for talk in site.talks reversed %}
-      {% if talk.talk_type == 'conference' and talk.talk_scope == 'domestic' %}
-        <li><b>{{ talk.title }}</b><br>{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</li>
-      {% endif %}
-    {% endfor %}
-    </ul>
-  </details>
-</div>
-
-<!-- 2. Workshop 내용 -->
-<div id="content-workshop" class="tab-content">
-  <details>
-    <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">International</summary>
-    <ul>
-    {% for talk in site.talks reversed %}
-      {% if talk.talk_type == 'workshop' and talk.talk_scope == 'international' %}
-        <li><b>{{ talk.title }}</b><br>{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</li>
-      {% endif %}
-    {% endfor %}
-    </ul>
-  </details>
-  <details>
-    <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">Domestic</summary>
-    <ul>
-    {% for talk in site.talks reversed %}
-      {% if talk.talk_type == 'workshop' and talk.talk_scope == 'domestic' %}
-        <li><b>{{ talk.title }}</b><br>{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</li>
-      {% endif %}
-    {% endfor %}
-    </ul>
-  </details>
-</div>
-
-<!-- 3. Seminar 내용 -->
-<div id="content-seminar" class="tab-content">
-  <details>
-    <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">International</summary>
-    <ul>
-    {% for talk in site.talks reversed %}
-      {% if talk.talk_type == 'seminar' and talk.talk_scope == 'international' %}
-        <li><b>{{ talk.title }}</b><br>{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</li>
-      {% endif %}
-    {% endfor %}
-    </ul>
-  </details>
-  <details>
-    <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">Domestic</summary>
-    <ul>
-    {% for talk in site.talks reversed %}
-      {% if talk.talk_type == 'seminar' and talk.talk_scope == 'domestic' %}
-        <li><b>{{ talk.title }}</b><br>{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</li>
-      {% endif %}
-    {% endfor %}
-    </ul>
-  </details>
-</div>
-
-<!-- 인라인 자바스크립트: 버튼 클릭 시 active 클래스 제어 -->
-<script>
-  function switchTab(evt, targetId) {
-    var contents = document.getElementsByClassName("tab-content");
-    for (var i = 0; i < contents.length; i++) {
-      contents[i].classList.remove("active");
-    }
-    
-    var buttons = document.getElementsByClassName("tab-btn");
-    for (var j = 0; j < buttons.length; j++) {
-      buttons[j].classList.remove("active");
-    }
-    
-    document.getElementById(targetId).classList.add("active");
-    evt.currentTarget.classList.add("active");
-  }
+  document.querySelectorAll('.tabs button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      document.querySelectorAll('.tab').forEach(function (t) { t.classList.toggle('on', t.id === 'tab-' + b.dataset.tab); });
+    });
+  });
 </script>

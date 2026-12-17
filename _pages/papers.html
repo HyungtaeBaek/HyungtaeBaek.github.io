@@ -1,70 +1,63 @@
 ---
-layout: archive
+layout: card
 title: "Papers"
 permalink: /papers/
-author_profile: true
 ---
-<!-- MathJax 설정: 목록 페이지에서도 $ 기호가 수식으로 변환되도록 스위치 켜기 -->
-<script>
-  MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']]
-    }
-  };
-</script>
-<script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{% include base_path %}
+<div class="c">
+  <h2 class="t">Papers</h2>
 
-<details>
-  <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">Published Papers</summary>
-  <ul>
-  {% for post in site.papers %}
-    {% if post.paper_status == 'published' %}
-      <li>
-        {% if post.citation %}
-          {{ post.citation }}
-        {% else %}
-          {{ post.title }}
-        {% endif %}
-        <a href="{{ post.url }}" style="font-weight: bold;">[detail]</a>
-      </li>
-    {% endif %}
-  {% endfor %}
-  </ul>
-</details>
+  <!-- Published Papers -->
+  {% assign list = site.papers | where: "paper_status", "published" | sort: "date" | reverse %}
+  <details class="sec">
+    <summary>Published Papers<span class="cnt">{{ list.size }}</span></summary>
+    <div class="bd">
+    {% for post in list %}
+      <div class="it">
+        {% if post.citation %}{{ post.citation }}{% else %}{{ post.title }}{% endif %}
+        <div class="lk">
+          <a href="{{ base_path }}{{ post.url }}">Detail</a>
+          {% if post.slidesurl and post.slidesurl != "" %}<a href="{{ post.slidesurl }}">Journal Link</a>{% endif %}
+          {% if post.bibtexurl and post.bibtexurl != "" %}<a href="{{ base_path }}{{ post.bibtexurl }}">BibTeX</a>{% endif %}
+        </div>
+      </div>
+    {% endfor %}
+    </div>
+  </details>
 
-<details>
-  <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">Accepted Papers</summary>
-  <ul>
-  {% for post in site.papers %}
-    {% if post.paper_status == 'accepted' %}
-      <li>
-        {% if post.citation %}
-          {{ post.citation }}
-        {% else %}
-          {{ post.title }}
-        {% endif %}
-        <a href="{{ post.url }}" style="font-weight: bold;">[detail]</a>
-      </li>
-    {% endif %}
-  {% endfor %}
-  </ul>
-</details>
+  <!-- Accepted Papers -->
+  {% assign list = site.papers | where: "paper_status", "accepted" | sort: "date" | reverse %}
+  <details class="sec">
+    <summary>Accepted Papers<span class="cnt">{{ list.size }}</span></summary>
+    <div class="bd">
+    {% for post in list %}
+      <div class="it">
+        {% if post.citation %}{{ post.citation }}{% else %}{{ post.title }}{% endif %}
+        <div class="lk">
+          <a href="{{ base_path }}{{ post.url }}">Detail</a>
+          {% if post.slidesurl and post.slidesurl != "" %}<a href="{{ post.slidesurl }}">Journal Link</a>{% endif %}
+          {% if post.bibtexurl and post.bibtexurl != "" %}<a href="{{ base_path }}{{ post.bibtexurl }}">BibTeX</a>{% endif %}
+        </div>
+      </div>
+    {% endfor %}
+    </div>
+  </details>
 
-<details>
-  <summary style="font-size: 1.5em; font-weight: bold; cursor: pointer; margin-bottom: 0.5em;">Submitted Papers</summary>
-  <ul>
-  {% for post in site.papers %}
-    {% if post.paper_status == 'submitted' %}
-      <li>
-        {% if post.citation %}
-          {{ post.citation }}
-        {% else %}
-          {{ post.title }}
-        {% endif %}
-        <a href="{{ post.url }}" style="font-weight: bold;">[detail]</a>
-      </li>
-    {% endif %}
-  {% endfor %}
-  </ul>
-</details>
-
+  <!-- Submitted Papers -->
+  {% assign list = site.papers | where: "paper_status", "submitted" | sort: "date" | reverse %}
+  <details class="sec">
+    <summary>Submitted Papers<span class="cnt">{{ list.size }}</span></summary>
+    <div class="bd">
+    {% for post in list %}
+      <div class="it">
+        {% if post.citation %}{{ post.citation }}{% else %}{{ post.title }}{% endif %}
+        <div class="lk">
+          <a href="{{ base_path }}{{ post.url }}">Detail</a>
+          {% if post.slidesurl and post.slidesurl != "" %}<a href="{{ post.slidesurl }}">Journal Link</a>{% endif %}
+          {% if post.bibtexurl and post.bibtexurl != "" %}<a href="{{ base_path }}{{ post.bibtexurl }}">BibTeX</a>{% endif %}
+        </div>
+      </div>
+    {% endfor %}
+    </div>
+  </details>
+</div>
