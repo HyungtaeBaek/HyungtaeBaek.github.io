@@ -37,7 +37,6 @@ More details can be found on the [Research](/research/) page.
 <h2 class="t" style="margin-top:24px">Research interests</h2>
 <span class="pill n">Multiplicative ideal theory</span>
 <span class="pill n">Representation theory</span>
-<span class="pill n">Homological algebra</span>
 </div>
 
 <!-- 3. 오른쪽 카드: News (새 소식은 맨 위에 한 줄씩 추가하면 됩니다) -->

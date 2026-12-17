@@ -18,7 +18,7 @@ redirect_from:
 
 Research Interests
 ======
-Multiplicative ideal theory, Representation theory, Homological algebra
+Multiplicative ideal theory, Representation theory
 
 Education
 ======
