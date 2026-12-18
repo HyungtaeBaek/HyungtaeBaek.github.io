@@ -15,16 +15,16 @@ permalink: /talks/
   @media (max-width: 760px) { .row { grid-template-columns: 1fr; } }
 </style>
 <div class="c">
-  <h2 class="t">Talks <small>{{ all.size }} in total</small></h2>
+  <h2 class="t"><span class="en">Talks <small>{{ all.size }} in total</small></span><span class="ko">발표 <small>총 {{ all.size }}회</small></span></h2>
 
   <!-- 탭 버튼 -->
   <div class="tabs">
     {% assign n = all | where: "talk_type", "conference" %}
-    <button class="on" data-tab="conference">Conference<span>{{ n.size }}</span></button>
+    <button class="on" data-tab="conference"><span class="en">Conference</span><span class="ko">학회</span><span class="cn">{{ n.size }}</span></button>
     {% assign n = all | where: "talk_type", "workshop" %}
-    <button class="" data-tab="workshop">Workshop<span>{{ n.size }}</span></button>
+    <button class="" data-tab="workshop"><span class="en">Workshop</span><span class="ko">워크숍</span><span class="cn">{{ n.size }}</span></button>
     {% assign n = all | where: "talk_type", "seminar" %}
-    <button class="" data-tab="seminar">Seminar<span>{{ n.size }}</span></button>
+    <button class="" data-tab="seminar"><span class="en">Seminar</span><span class="ko">세미나</span><span class="cn">{{ n.size }}</span></button>
   </div>
 
   <!-- Conference -->
@@ -32,7 +32,7 @@ permalink: /talks/
     {% assign list = all | where: "talk_type", "conference" | where: "talk_scope", "international" %}
     {% if list.size > 0 %}
     <details class="sec">
-      <summary>International<span class="cnt">{{ list.size }}</span></summary>
+      <summary><span class="en">International</span><span class="ko">국제</span><span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
       {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
       {% for y in years %}
@@ -47,7 +47,7 @@ permalink: /talks/
     {% assign list = all | where: "talk_type", "conference" | where: "talk_scope", "domestic" %}
     {% if list.size > 0 %}
     <details class="sec">
-      <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
+      <summary><span class="en">Domestic</span><span class="ko">국내</span><span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
       {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
       {% for y in years %}
@@ -66,7 +66,7 @@ permalink: /talks/
     {% assign list = all | where: "talk_type", "workshop" | where: "talk_scope", "international" %}
     {% if list.size > 0 %}
     <details class="sec">
-      <summary>International<span class="cnt">{{ list.size }}</span></summary>
+      <summary><span class="en">International</span><span class="ko">국제</span><span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
       {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
       {% for y in years %}
@@ -81,7 +81,7 @@ permalink: /talks/
     {% assign list = all | where: "talk_type", "workshop" | where: "talk_scope", "domestic" %}
     {% if list.size > 0 %}
     <details class="sec">
-      <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
+      <summary><span class="en">Domestic</span><span class="ko">국내</span><span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
       {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
       {% for y in years %}
@@ -100,7 +100,7 @@ permalink: /talks/
     {% assign list = all | where: "talk_type", "seminar" | where: "talk_scope", "international" %}
     {% if list.size > 0 %}
     <details class="sec">
-      <summary>International<span class="cnt">{{ list.size }}</span></summary>
+      <summary><span class="en">International</span><span class="ko">국제</span><span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
       {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
       {% for y in years %}
@@ -115,7 +115,7 @@ permalink: /talks/
     {% assign list = all | where: "talk_type", "seminar" | where: "talk_scope", "domestic" %}
     {% if list.size > 0 %}
     <details class="sec">
-      <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
+      <summary><span class="en">Domestic</span><span class="ko">국내</span><span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
       {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
       {% for y in years %}

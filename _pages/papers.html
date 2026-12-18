@@ -12,12 +12,12 @@ permalink: /papers/
   @media (max-width: 760px) { .row { grid-template-columns: 1fr; } }
 </style>
 <div class="c">
-  <h2 class="t">Papers</h2>
+  <h2 class="t"><span class="en">Papers</span><span class="ko">논문</span></h2>
 
   <!-- Published Papers -->
   {% assign list = site.papers | where: "paper_status", "published" | sort: "date" | reverse %}
   <details class="sec">
-    <summary>Published Papers<span class="cnt">{{ list.size }}</span></summary>
+    <summary><span class="en">Published Papers</span><span class="ko">게재된 논문</span><span class="cnt">{{ list.size }}</span></summary>
     <div class="bd">
     {% assign years = list | group_by_exp: "p", "p.date | date: '%Y'" %}
     {% for y in years %}
@@ -39,7 +39,7 @@ permalink: /papers/
   <!-- Accepted Papers -->
   {% assign list = site.papers | where: "paper_status", "accepted" | sort: "date" | reverse %}
   <details class="sec">
-    <summary>Accepted Papers<span class="cnt">{{ list.size }}</span></summary>
+    <summary><span class="en">Accepted Papers</span><span class="ko">게재 승인된 논문</span><span class="cnt">{{ list.size }}</span></summary>
     <div class="bd">
     {% assign years = list | group_by_exp: "p", "p.date | date: '%Y'" %}
     {% for y in years %}
@@ -61,7 +61,7 @@ permalink: /papers/
   <!-- Submitted Papers -->
   {% assign list = site.papers | where: "paper_status", "submitted" | sort: "date" | reverse %}
   <details class="sec">
-    <summary>Submitted Papers<span class="cnt">{{ list.size }}</span></summary>
+    <summary><span class="en">Submitted Papers</span><span class="ko">투고 중인 논문</span><span class="cnt">{{ list.size }}</span></summary>
     <div class="bd">
     {% assign years = list | group_by_exp: "p", "p.date | date: '%Y'" %}
     {% for y in years %}
