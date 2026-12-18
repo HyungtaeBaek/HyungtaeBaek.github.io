@@ -33,7 +33,7 @@ Awards & Fellowships
 Service
 ======
 * **President**, BK21 Graduate Student Council, School of Mathematics, Kyungpook National University (Mar. 2023 – Feb. 2025)
-* The 5th KNU Graduate School Public Relations Monitoring Group, Kyungpook National University (Apr. 2024 – Feb. 2025)
+* **President**, The 5th KNU Graduate School Public Relations Monitoring Group, Kyungpook National University (Apr. 2024 – Feb. 2025)
 
 Talks
 ======
@@ -67,7 +67,7 @@ Talks
 봉사
 ======
 * **대표**, 경북대학교 수학과 BK21 대학원 자치위원회 (2023년 3월 – 2025년 2월)
-* 제5기 경북대학교 대학원 홍보 모니터링단 (2024년 4월 – 2025년 2월)
+* **대표**, 제5기 경북대학교 대학원 홍보 모니터링단 (2024년 4월 – 2025년 2월)
 
 발표
 ======

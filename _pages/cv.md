@@ -81,7 +81,7 @@ Services
 * **Main organizer**, 2025 Workshop for Young Mathematicians in Korea, Sep. 2024 – Aug. 2025
 * **Co-organizer**, 2024 Workshop for Young Mathematicians in Korea, Jan. 2024 – Aug. 2024
 * **President**, BK21 Graduate Student Council, School of Mathematics, Kyungpook National University, Mar. 2023 – Feb. 2025
-* The 5th KNU Graduate School Public Relations Monitoring Group, Kyungpook National University, Apr. 2024 – Feb. 2025
+* **President**, The 5th KNU Graduate School Public Relations Monitoring Group, Kyungpook National University, Apr. 2024 – Feb. 2025
 
 Skills
 ======
@@ -160,7 +160,7 @@ Skills
 * **조직위원장**, 2025 Workshop for Young Mathematicians in Korea, 2024년 9월 – 2025년 8월
 * **조직위원**, 2024 Workshop for Young Mathematicians in Korea, 2024년 1월 – 2024년 8월
 * **대표**, 경북대학교 수학과 BK21 대학원 자치위원회, 2023년 3월 – 2025년 2월
-* 제5기 경북대학교 대학원 홍보 모니터링단, 2024년 4월 – 2025년 2월
+* **대표**, 제5기 경북대학교 대학원 홍보 모니터링단, 2024년 4월 – 2025년 2월
 
 기타
 ======
