@@ -17,8 +17,8 @@ layout: compress
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
   <script>
-    /* 언어 설정: 한 번 고른 언어를 기억합니다 */
-    if (localStorage.getItem('lang') === 'ko') document.documentElement.classList.add('ko');
+    /* 언어 설정: 처음 접속하면 항상 영어, 같은 창에서 페이지를 옮길 때만 고른 언어를 유지합니다 */
+    if (sessionStorage.getItem('lang') === 'ko') document.documentElement.classList.add('ko');
   </script>
   <style>
     /* 카드형 디자인: 색을 바꾸려면 아래 세 줄만 고치면 됩니다 */
@@ -130,10 +130,10 @@ layout: compress
   <script>
     function setLang(l) {
       document.documentElement.classList.toggle('ko', l === 'ko');
-      localStorage.setItem('lang', l);
+      sessionStorage.setItem('lang', l);
       document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('on', b.dataset.l === l); });
     }
-    setLang(localStorage.getItem('lang') || 'en');
+    setLang(sessionStorage.getItem('lang') || 'en');
   </script>
   {% include footer/custom.html %}
 </body>
