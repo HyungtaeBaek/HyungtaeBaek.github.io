@@ -5,6 +5,15 @@ permalink: /talks/
 ---
 {% include base_path %}
 {% assign all = site.talks | sort: "date" | reverse %}
+<style>
+  /* 펼친 목록 안: 연도별, 날짜별 표시 */
+  .yr { color: var(--green); font-size: 20px; font-weight: 800; margin: 18px 0 4px; }
+  .row { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid #eef0ee; font-size: 15px; }
+  .row .dt { color: var(--green); font-weight: 700; }
+  .row .tt { font-weight: 700; color: #1d1d1d; }
+  .row .mt { color: #666; font-size: 14px; }
+  @media (max-width: 760px) { .row { grid-template-columns: 1fr; } }
+</style>
 <div class="c">
   <h2 class="t">Talks <small>{{ all.size }} in total</small></h2>
 
@@ -25,8 +34,12 @@ permalink: /talks/
     <details class="sec">
       <summary>International<span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
-      {% for talk in list %}
-        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
+      {% for y in years %}
+        <div class="yr">{{ y.name }}</div>
+        {% for talk in y.items %}
+        <div class="row"><div class="dt">{{ talk.date | date: "%b %d" }}</div><div><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}</div></div></div>
+        {% endfor %}
       {% endfor %}
       </div>
     </details>
@@ -36,8 +49,12 @@ permalink: /talks/
     <details class="sec">
       <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
-      {% for talk in list %}
-        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
+      {% for y in years %}
+        <div class="yr">{{ y.name }}</div>
+        {% for talk in y.items %}
+        <div class="row"><div class="dt">{{ talk.date | date: "%b %d" }}</div><div><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}</div></div></div>
+        {% endfor %}
       {% endfor %}
       </div>
     </details>
@@ -51,8 +68,12 @@ permalink: /talks/
     <details class="sec">
       <summary>International<span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
-      {% for talk in list %}
-        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
+      {% for y in years %}
+        <div class="yr">{{ y.name }}</div>
+        {% for talk in y.items %}
+        <div class="row"><div class="dt">{{ talk.date | date: "%b %d" }}</div><div><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}</div></div></div>
+        {% endfor %}
       {% endfor %}
       </div>
     </details>
@@ -62,8 +83,12 @@ permalink: /talks/
     <details class="sec">
       <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
-      {% for talk in list %}
-        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
+      {% for y in years %}
+        <div class="yr">{{ y.name }}</div>
+        {% for talk in y.items %}
+        <div class="row"><div class="dt">{{ talk.date | date: "%b %d" }}</div><div><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}</div></div></div>
+        {% endfor %}
       {% endfor %}
       </div>
     </details>
@@ -77,8 +102,12 @@ permalink: /talks/
     <details class="sec">
       <summary>International<span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
-      {% for talk in list %}
-        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
+      {% for y in years %}
+        <div class="yr">{{ y.name }}</div>
+        {% for talk in y.items %}
+        <div class="row"><div class="dt">{{ talk.date | date: "%b %d" }}</div><div><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}</div></div></div>
+        {% endfor %}
       {% endfor %}
       </div>
     </details>
@@ -88,8 +117,12 @@ permalink: /talks/
     <details class="sec">
       <summary>Domestic<span class="cnt">{{ list.size }}</span></summary>
       <div class="bd">
-      {% for talk in list %}
-        <div class="it"><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}, {{ talk.date | date: "%b %-d, %Y" }}</div></div>
+      {% assign years = list | group_by_exp: "t", "t.date | date: '%Y'" %}
+      {% for y in years %}
+        <div class="yr">{{ y.name }}</div>
+        {% for talk in y.items %}
+        <div class="row"><div class="dt">{{ talk.date | date: "%b %d" }}</div><div><div class="tt">{{ talk.title }}</div><div class="mt">{{ talk.venue }}, {{ talk.location }}</div></div></div>
+        {% endfor %}
       {% endfor %}
       </div>
     </details>
