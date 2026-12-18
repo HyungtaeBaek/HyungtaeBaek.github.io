@@ -19,7 +19,7 @@ layout: card
 </div>
 {% else %}
 <div class="c">
-  {% if page.title %}<h2 class="t">{{ page.title }}</h2>{% endif %}
+  {% if page.title %}<h2 class="t">{% if page.title_ko %}<span class="en">{{ page.title }}</span><span class="ko">{{ page.title_ko }}</span>{% else %}{{ page.title }}{% endif %}</h2>{% endif %}
   <div class="ct">{{ content }}</div>
 </div>
 {% endif %}
