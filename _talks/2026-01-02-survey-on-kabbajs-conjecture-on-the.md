@@ -2,7 +2,7 @@
 title: "Survey on Kabbaj's conjecture on the Nagata ring and the Serre's conjecture ring"
 collection: talks
 talk_type: "workshop"
-talk_scope: "international"
+talk_scope: "domestic"
 permalink: /talks/2026-01-02-survey-on-kabbajs-conjecture-on-the
 venue: "Workshop on Rings, Modules, and Monoids"
 date: 2026-01-02
