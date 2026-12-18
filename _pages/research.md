@@ -64,18 +64,18 @@ and admit an adapted block basis, by constructing two explicit families of modul
 
 <div class="ko" markdown="1">
 
-저의 주된 연구 분야는 가환대수학, 그중에서도 **곱셈적 아이디얼 이론**이며, 최근에는 **표현론**도 연구하고 있습니다.
+저의 주된 연구 분야는 가환대수학(commutative algebra), 그중에서도 **곱셈적 아이디얼 이론(multiplicative ideal theory)**이며, 최근에는 **표현론(representation theory)**도 연구하고 있습니다.
 아래에 주요 연구 주제와 관련 논문, 발표를 정리했습니다.
 
-Anderson 환
+앤더슨 환 (Anderson ring)
 ======
 $R$을 단위원을 갖는 가환환, $X$를 $R$ 위의 부정원이라 하겠습니다.
-$R$의 *Anderson 환*은 다항식환 $R[X]$의 분수환 $R[X]_A$이며, 여기서
+$R$의 *앤더슨 환(Anderson ring)*은 다항식환 $R[X]$의 분수환 $R[X]_A$이며, 여기서
 $A=\\{f\in R[X] \mid f(0)=1\\}$입니다.
-이는 (동형의 의미에서) Nagata 환과 Serre 추측 환의 공통 부분환이며, 제 박사학위 논문 *A quotient extension of the polynomial ring: The Anderson ring*의 주제입니다.
+이는 (동형의 의미에서) 나가타 환(Nagata ring)과 세르 추측 환(Serre's conjecture ring)의 공통 부분환이며, 제 박사학위 논문 *A quotient extension of the polynomial ring: The Anderson ring*의 주제입니다.
 
 $R$과 $R[X]_A$ 사이에서 환론적 성질이 어떻게 전이되는지를 연구합니다.
-Prüfer 형, Krull 형 조건, $R[X]_A$ 위의 star-연산, 그리고 $w$-극대 스펙트럼의 구조 등이 그 예입니다.
+프뤼퍼형(Prüfer-like) 조건과 크룰형(Krull-like) 조건, $R[X]_A$ 위의 별연산(star-operation), 그리고 $w$-극대 스펙트럼($w$-maximal spectrum)의 구조 등이 그 예입니다.
 
 **관련 논문**
 * [A special subring of the Nagata ring and the Serre's conjecture ring]({{ base_path }}/papers/subring-Nagata-Serre) (공저: 임정욱), 투고 중
@@ -87,13 +87,13 @@ Prüfer 형, Krull 형 조건, $R[X]_A$ 위의 star-연산, 그리고 $w$-극대
 * $w$-operation on the Anderson rings, International Conference on Representation of Algebra, 중국 상하이, 2024
 * A special polynomial extension: the Anderson rings I & II, Seminar for Graduate Students, 파도바 대학교, 2026
 
-Star-연산과 $w$-Hilbert 정역
+별연산과 $w$-힐베르트 정역 (Star-operations and $w$-Hilbert domains)
 ======
-Star-연산, 특히 $w$-연산은 정역에 관한 고전적인 개념들을 확장하는 유연한 틀을 제공합니다.
-저는 *$w$-Hilbert 정역*이라는 개념을 도입하고, Hilbert 정역, strong Mori 정역, UMT 정역과의 관계를 ($D+M$ 구성의 예를 통해) 연구했으며,
-다항식환과 Anderson 환이 $w$-Hilbert 정역이 될 조건을 밝혔습니다.
-또한 $w$-secondary 가군을 이용한 $t$-almost Dedekind 정역의 특성화와,
-정역의 국소적 성질이 확장 및 pullback 구성에서 어떻게 변하는지도 연구했습니다.
+별연산, 특히 $w$-연산($w$-operation)은 정역(integral domain)에 관한 고전적인 개념들을 확장하는 유연한 틀을 제공합니다.
+저는 *$w$-힐베르트 정역($w$-Hilbert domain)*이라는 개념을 도입하고, 힐베르트 정역(Hilbert domain), 강 모리 정역(strong Mori domain), UMT 정역(UMT domain)과의 관계를 $D+M$ 구성의 예를 통해 연구했으며,
+다항식환과 앤더슨 환이 $w$-힐베르트 정역이 될 조건을 밝혔습니다.
+또한 $w$-이차 가군($w$-secondary module)을 이용한 $t$-거의 데데킨트 정역($t$-almost Dedekind domain)의 특성화와,
+정역의 국소적 성질이 확장 및 풀백 구성(pullback construction)에서 어떻게 변하는지도 연구했습니다.
 
 **관련 논문**
 * [On $w$-Hilbert domains]({{ base_path }}/papers/w-Hilbert-domain), 투고 중
@@ -105,10 +105,10 @@ Star-연산, 특히 $w$-연산은 정역에 관한 고전적인 개념들을 확
 * On $w$-Hilbert domains, 대한수학회 창립 80주년 기념 국제학술대회, 서울, 2026
 * A new approach to $w$-operations inspired by Hilbert rings, 2026 한국전산응용수학회 학술대회, 제주 (우수발표상)
 
-표현론
+표현론 (Representation theory)
 ======
 최근에는 $(C_1^{\vee},C_1)$ 형 nil-DAHA의 표현론을 연구하고 있습니다.
-두 개의 자연스러운 연산자에 대해 multiplicity-free이고 적절한 블록 기저를 갖는 유한차원 기약 가군들을,
+두 개의 자연스러운 연산자에 대해 중복도가 없고(multiplicity-free) 적절한 블록 기저(block basis)를 갖는 유한차원 기약 가군(irreducible module)들을,
 두 가지 구체적인 가군족을 구성하여 분류했습니다.
 
 **관련 논문**

@@ -73,8 +73,8 @@ More details can be found on the [Research](/research/) page.
 저는 전북대학교 수학과 박사후연구원입니다.
 2026년 8월 경북대학교에서 임정욱 교수님의 지도로 수학 박사학위를 받았습니다.
 
-주된 연구 분야는 가환대수학, 그중에서도 **곱셈적 아이디얼 이론**으로, Anderson 환, star-연산, $w$-Hilbert 정역 등을 연구하고 있습니다.
-최근에는 **표현론**, 특히 $(C_1^{\vee},C_1)$ 형 nil-DAHA 위의 가군에 대해서도 연구하고 있습니다.
+주된 연구 분야는 가환대수학(commutative algebra), 그중에서도 **곱셈적 아이디얼 이론(multiplicative ideal theory)**으로, 앤더슨 환(Anderson ring), 별연산(star-operation), $w$-힐베르트 정역($w$-Hilbert domain) 등을 연구하고 있습니다.
+최근에는 **표현론(representation theory)**, 특히 $(C_1^{\vee},C_1)$ 형 nil-DAHA 위의 가군(module)에 대해서도 연구하고 있습니다.
 자세한 내용은 [Research](/research/) 페이지에서 보실 수 있습니다.
 
 </div>
