@@ -4,6 +4,13 @@ title: "Papers"
 permalink: /papers/
 ---
 {% include base_path %}
+<style>
+  /* 펼친 목록 안: 연도별, 월별 표시 */
+  .yr { color: var(--green); font-size: 20px; font-weight: 800; margin: 18px 0 4px; }
+  .row { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid #eef0ee; font-size: 15px; }
+  .row .dt { color: var(--green); font-weight: 700; }
+  @media (max-width: 760px) { .row { grid-template-columns: 1fr; } }
+</style>
 <div class="c">
   <h2 class="t">Papers</h2>
 
@@ -12,15 +19,19 @@ permalink: /papers/
   <details class="sec">
     <summary>Published Papers<span class="cnt">{{ list.size }}</span></summary>
     <div class="bd">
-    {% for post in list %}
-      <div class="it">
+    {% assign years = list | group_by_exp: "p", "p.date | date: '%Y'" %}
+    {% for y in years %}
+      <div class="yr">{{ y.name }}</div>
+      {% for post in y.items %}
+      <div class="row"><div class="dt">{{ post.date | date: "%b" }}</div><div>
         {% if post.citation %}{{ post.citation }}{% else %}{{ post.title }}{% endif %}
         <div class="lk">
           <a href="{{ base_path }}{{ post.url }}">Detail</a>
           {% if post.slidesurl and post.slidesurl != "" %}<a href="{{ post.slidesurl }}">Journal Link</a>{% endif %}
           {% if post.bibtexurl and post.bibtexurl != "" %}<a href="{{ base_path }}{{ post.bibtexurl }}">BibTeX</a>{% endif %}
         </div>
-      </div>
+      </div></div>
+      {% endfor %}
     {% endfor %}
     </div>
   </details>
@@ -30,15 +41,19 @@ permalink: /papers/
   <details class="sec">
     <summary>Accepted Papers<span class="cnt">{{ list.size }}</span></summary>
     <div class="bd">
-    {% for post in list %}
-      <div class="it">
+    {% assign years = list | group_by_exp: "p", "p.date | date: '%Y'" %}
+    {% for y in years %}
+      <div class="yr">{{ y.name }}</div>
+      {% for post in y.items %}
+      <div class="row"><div class="dt">{{ post.date | date: "%b" }}</div><div>
         {% if post.citation %}{{ post.citation }}{% else %}{{ post.title }}{% endif %}
         <div class="lk">
           <a href="{{ base_path }}{{ post.url }}">Detail</a>
           {% if post.slidesurl and post.slidesurl != "" %}<a href="{{ post.slidesurl }}">Journal Link</a>{% endif %}
           {% if post.bibtexurl and post.bibtexurl != "" %}<a href="{{ base_path }}{{ post.bibtexurl }}">BibTeX</a>{% endif %}
         </div>
-      </div>
+      </div></div>
+      {% endfor %}
     {% endfor %}
     </div>
   </details>
@@ -48,15 +63,19 @@ permalink: /papers/
   <details class="sec">
     <summary>Submitted Papers<span class="cnt">{{ list.size }}</span></summary>
     <div class="bd">
-    {% for post in list %}
-      <div class="it">
+    {% assign years = list | group_by_exp: "p", "p.date | date: '%Y'" %}
+    {% for y in years %}
+      <div class="yr">{{ y.name }}</div>
+      {% for post in y.items %}
+      <div class="row"><div class="dt">{{ post.date | date: "%b" }}</div><div>
         {% if post.citation %}{{ post.citation }}{% else %}{{ post.title }}{% endif %}
         <div class="lk">
           <a href="{{ base_path }}{{ post.url }}">Detail</a>
           {% if post.slidesurl and post.slidesurl != "" %}<a href="{{ post.slidesurl }}">Journal Link</a>{% endif %}
           {% if post.bibtexurl and post.bibtexurl != "" %}<a href="{{ base_path }}{{ post.bibtexurl }}">BibTeX</a>{% endif %}
         </div>
-      </div>
+      </div></div>
+      {% endfor %}
     {% endfor %}
     </div>
   </details>
