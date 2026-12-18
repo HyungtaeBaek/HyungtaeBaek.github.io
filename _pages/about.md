@@ -31,7 +31,11 @@ redirect_from:
 <div class="g2">
 
 <div class="c" markdown="1">
-<h2 class="t">Welcome to my homepage</h2>
+<h2 class="t">Research interests</h2>
+<span class="pill n">Multiplicative ideal theory</span>
+<span class="pill n">Representation theory</span>
+
+<h2 class="t" style="margin-top:24px">About me</h2>
 
 I am a postdoctoral researcher in the Department of Mathematics at Jeonbuk National University, Jeonju, Korea.
 I received my Ph.D. in Mathematics from Kyungpook National University in August 2026 under the supervision of Prof. Jung Wook Lim.
@@ -40,9 +44,6 @@ My research lies in commutative algebra, mainly **multiplicative ideal theory**:
 More recently, I have also been working on **representation theory**, in particular on modules over a nil-DAHA of type $(C_1^{\vee},C_1)$.
 More details can be found on the [Research](/research/) page.
 
-<h2 class="t" style="margin-top:24px">Research interests</h2>
-<span class="pill n">Multiplicative ideal theory</span>
-<span class="pill n">Representation theory</span>
 </div>
 
 <div class="c news" markdown="1">
@@ -63,7 +64,11 @@ More details can be found on the [Research](/research/) page.
 <div class="g2">
 
 <div class="c" markdown="1">
-<h2 class="t">홈페이지에 오신 것을 환영합니다</h2>
+<h2 class="t">연구 분야</h2>
+<span class="pill n">곱셈적 아이디얼 이론</span>
+<span class="pill n">표현론</span>
+
+<h2 class="t" style="margin-top:24px">소개</h2>
 
 저는 전북대학교 수학과 박사후연구원입니다.
 2026년 8월 경북대학교에서 임정욱 교수님의 지도로 수학 박사학위를 받았습니다.
@@ -72,9 +77,6 @@ More details can be found on the [Research](/research/) page.
 최근에는 **표현론**, 특히 $(C_1^{\vee},C_1)$ 형 nil-DAHA 위의 가군에 대해서도 연구하고 있습니다.
 자세한 내용은 [Research](/research/) 페이지에서 보실 수 있습니다.
 
-<h2 class="t" style="margin-top:24px">연구 분야</h2>
-<span class="pill n">곱셈적 아이디얼 이론</span>
-<span class="pill n">표현론</span>
 </div>
 
 <div class="c news" markdown="1">
